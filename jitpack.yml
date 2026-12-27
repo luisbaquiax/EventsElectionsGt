@@ -1,0 +1,5 @@
+# JitPack compila con Java 8 por defecto. Se compila con 21: los servicios, en Java 25, la leen igual.
+jdk:
+  - openjdk21
+install:
+  - sh ./mvnw -B install -DskipTests
